@@ -1,0 +1,26 @@
+/* 刻意错误示例 — 仅用于讨论，不要 make */
+/dts-v1/;
+/ {
+	compatible = "broken,example";
+	#address-cells = <1>;
+	#size-cells = <1>;
+
+	uart@1000 {
+		compatible = "ns16550a";
+		/* 缺少 reg — bind 失败 */
+		interrupts = <32>;
+	};
+
+	i2c@2000 {
+		compatible = "snps,designware-i2c";
+		reg = <0x2000 0x100>;
+		#address-cells = <1>;
+		/* 缺少 #size-cells — dtc 可能警告或子节点解析异常 */
+
+		sensor@48 {
+			compatible = "vendor,sensor";
+			reg = <0x48>;
+			reset-gpios = <&missing_gpio 5 0>;
+		};
+	};
+};

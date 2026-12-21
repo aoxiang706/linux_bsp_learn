@@ -1,0 +1,20 @@
+# build artifacts
+**/build/
+**/*.ko
+**/*.mod
+**/*.mod.c
+**/*.o
+**/.tmp_versions/
+**/Module.symvers
+**/modules.order
+**/*.dtb
+**/*.dtbo
+**/mmio_sim
+**/hello_aarch64
+/out/
+/.cache/
+
+# optional downloads
+/vendor-samples/
+/buildroot/
+/yocto/

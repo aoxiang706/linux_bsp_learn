@@ -1,0 +1,12 @@
+# Example eMMC layout (logical — sizes are illustrative)
+
+| Partition | Label    | Role              | Notes                    |
+|-----------|----------|-------------------|--------------------------|
+| p1        | boot_a   | kernel + dtb + extlinux | Slot A             |
+| p2        | boot_b   | same              | Slot B OTA               |
+| p3        | rootfs_a | root filesystem   | read-only squashfs optional |
+| p4        | rootfs_b | root filesystem   | A/B update               |
+| p5        | persist  | calibration/VIN   | factory data             |
+| p6        | userdata | maps/logs         | wear-leveling            |
+
+U-Boot env: `bootslot=a|b`, `upgrade_available=1`

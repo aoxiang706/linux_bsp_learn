@@ -1,0 +1,14 @@
+---
+description: linux_bsp_learn 个人笔记目录 taxonomy 与写法（notes/ 下编辑时遵循）
+globs: notes/**/*
+alwaysApply: false
+---
+
+# notes/ 组织规则
+
+- **`docs/`** = 仓库讲义；**`notes/`** = 个人归纳。不要互相复制大段内容，用链接互指。
+- **目录**：`concepts/`（通用概念）、`labs/labNN-*.md`（实验）、`platform/<板型>/`（真机）。
+- **一文一题**：新主题新建文件，禁止把 SoC、bootargs、lab 练习堆进同一篇无结构长文。
+- **文首元数据**：`> 类型` / `> 更新` / `> 关联`（lab 路径、SSH 设备）。
+- **交叉引用**：文末 `## 参见` + 更新 `notes/README.md` 文档地图表。
+- **详细流程**：读并执行 `.cursor/skills/linux-bsp-learn-notes/SKILL.md`。

@@ -34,6 +34,7 @@ make lab05    # 启动链路与分区（阅读 + 小练习）
 | 路径 | 说明 |
 |------|------|
 | `docs/` | 学习路线、厂商栈对照、面试/入职摸底知识点 |
+| `notes/` | **个人笔记**（见 `notes/README.md`：concepts / labs / platform） |
 | `labs/` | 可动手实验（尽量不依赖真实板子） |
 | `reference/` | DTS 样例、启动术语表、脚本模板 |
 | `scripts/` | 环境检查与可选依赖安装 |
